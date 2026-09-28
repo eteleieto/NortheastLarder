@@ -17,5 +17,8 @@ Young spruce growth has a long food and drink history in northern regions. Newly
 
 The common field test for a spruce needle is that it rolls between the fingers: unlike a flat fir or hemlock needle, it is roughly four-sided. Careful identification still matters around any wild needled evergreen.
 
+The edible subject is usually the spring flush, before each shoot becomes a stiff spray of mature needles. That brief stage has been used to flavor drinks as well as food: the National Park Service’s inventory of Wabanaki plant use records white spruce parts in food and beverage contexts, and spruce beer became a familiar northern drink made with young growth or other spruce material. The record is a reminder that “spruce flavor” can mean different parts of the tree, while fresh tips are prized for their tender texture and vivid new-growth aroma.[^3]
+
 [^1]: U.S. Forest Service, “[Pinaceae—Pine family](https://www.fs.usda.gov/nsl/Wpsm/Picea.pdf),” accessed August 21, 2026; University of Maine Cooperative Extension, “[Balsam Fir Tip Harvesting](https://extension.umaine.edu/publications/7011e/),” accessed August 21, 2026.
 [^2]: National Park Service, “[Inventory of Plants Used by Wabanakis](https://www.nps.gov/parkhistory/online_books/acad/wabanaki_peoples_vol2.pdf),” accessed August 21, 2026; National Park Service, “[Battle of the Bark](https://www.nps.gov/articles/000/battle-of-the-bark.htm),” 2022.
+[^3]: National Park Service, “[Inventory of Plants Used by Wabanakis](https://www.nps.gov/parkhistory/online_books/acad/wabanaki_peoples_vol2.pdf),” accessed September 28, 2026.
