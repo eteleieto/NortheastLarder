@@ -44,8 +44,13 @@ export default ((userOpts?: Partial<Options>) => {
   }: QuartzComponentProps) => {
     const opts = { ...defaultOptions(cfg), ...userOpts }
     const title = opts.title ?? "Browse"
-    // Several instances can coexist (right rail + mobile drawer sections)
-    const listId = `category-list-${title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`
+    // Several instances can coexist (right rail + mobile drawer sections), so the
+    // id includes where this one is shown.
+    const listId = ["category-list", title, displayClass]
+      .filter(Boolean)
+      .join("-")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
 
     return (
       <nav class={classNames(displayClass, "category-links")} aria-label={title}>

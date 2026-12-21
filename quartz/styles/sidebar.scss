@@ -124,7 +124,7 @@
   }
 
   ul.toc-content.overflow a {
-    opacity: 0.45;
+    opacity: 0.6; // keeps inactive entries above 4.5:1 contrast
     transition:
       opacity 0.2s ease,
       color 0.2s ease;

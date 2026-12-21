@@ -1,9 +1,9 @@
 name: Deploy Quartz site to GitHub Pages
  
+# northeastlarder.com is built and served by Cloudflare Pages. This GitHub Pages
+# copy is a manual fallback, so pushes no longer publish a duplicate site.
 on:
-  push:
-    branches:
-      - v4
+  workflow_dispatch:
  
 permissions:
   contents: read

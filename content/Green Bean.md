@@ -20,4 +20,4 @@ Cooked green-bean aroma is unusually complex, combining sulfurous and freshly gr
 [^1]: University of Maine Cooperative Extension, “[Food & Nutrition for the Home Gardener](https://extension.umaine.edu/gardening/manual/food-nutrition/),” accessed July 17, 2026.
 [^2]: University of Maine Cooperative Extension, “[Vegetable Varieties for Maine Gardens](https://extension.umaine.edu/publications/2190e/),” accessed July 17, 2026.
 [^3]: Harold McGee, *On Food and Cooking: The Science and Lore of the Kitchen*, rev. ed. (Scribner, 2004), PDF p. 350.
-[^4]: University of Minnesota Extension, “[Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/growing-beans),” accessed September 6, 2026.
+[^4]: University of Minnesota Extension, “[Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans),” accessed December 21, 2026.

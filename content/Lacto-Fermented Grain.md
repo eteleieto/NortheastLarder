@@ -25,7 +25,7 @@ Testing the effects of [[Lacto-Fermentation|lacto-fermentation]] on whole and pr
 
 1. **Standard Grain Ferment:** Combine equal parts grain and water with 4% salt by total weight. 
 2. **Nixtamalized Trial:** Combine equal parts nixtamalized grain and water with 4% salt. Add apple cider vinegar (6% of grain weight) to rapidly lower the initial pH, helping lactic acid bacteria outcompete undesirable microbes.
-3. **Acidification & Safety Note:** When fermenting high-starch grain substrates, early acidification is critical to suppress potential pathogens like [[Bacillus Cereus|*Bacillus cereus*]]. While spontaneous fermentation can work, back-slopping with active starter brine from a vegetable ferment provides a sufficient microbial load to safely colonize the substrate quickly.
+3. **Acidification & Safety Note:** When fermenting high-starch grain substrates, early acidification is critical to suppress potential pathogens like *[[Bacillus Cereus|Bacillus cereus]]*. While spontaneous fermentation can work, back-slopping with active starter brine from a vegetable ferment provides a sufficient microbial load to safely colonize the substrate quickly.
 
 ---
 

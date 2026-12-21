@@ -122,7 +122,7 @@ async function processOgImage(
   // The home card would otherwise just repeat the wordmark; use the tagline.
   const title =
     slug === "index"
-      ? (siteTagline(cfg.pageTitleSuffix) ?? cfg.pageTitle)
+      ? (cfg.siteTagline ?? cfg.pageTitle)
       : (fileData.frontmatter?.title ?? i18n(cfg.locale).propertyDefaults.title)
   const description =
     fileData.frontmatter?.socialDescription ??
@@ -149,12 +149,6 @@ async function processOgImage(
   })
 }
 
-// " | Northeast Larder - Fermentation & Regional Food Lab" -> "Fermentation & Regional Food Lab"
-function siteTagline(suffix: string | undefined): string | undefined {
-  const tagline = suffix?.split(" - ").slice(1).join(" - ").trim()
-  return tagline || undefined
-}
-
 const DEFAULT_CARD_SLUG = "static/og-image"
 
 /**
@@ -172,7 +166,7 @@ async function* processVirtualOgImages(
     allFiles.flatMap((data) => data.frontmatter?.tags ?? []).flatMap(getAllSegmentPrefixes),
   )
   const cards: { slug: string; title: string }[] = [
-    { slug: DEFAULT_CARD_SLUG, title: siteTagline(cfg.pageTitleSuffix) ?? cfg.pageTitle },
+    { slug: DEFAULT_CARD_SLUG, title: cfg.siteTagline ?? cfg.pageTitle },
     { slug: "tags/index", title: i18n(cfg.locale).pages.tagContent.tagIndex },
     ...[...tags].map((tag) => ({ slug: joinSegments("tags", tag), title: getCustomTitle(tag) })),
   ]

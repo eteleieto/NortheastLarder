@@ -4,6 +4,8 @@ import { CSSResourceToStyleElement, JSResourceToScriptElement } from "../util/re
 import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { unescapeHTML } from "../util/escape"
+import { extractRecipe } from "../util/recipeData"
+import { Root } from "hast"
 import { CustomOgImagesEmitterName } from "../plugins/emitters/ogImage"
 export default (() => {
   const Head: QuartzComponent = ({
@@ -11,6 +13,7 @@ export default (() => {
     fileData,
     externalResources,
     ctx,
+    tree,
   }: QuartzComponentProps) => {
     const titleSuffix = cfg.pageTitleSuffix ?? ""
 
@@ -20,8 +23,10 @@ export default (() => {
 
     let title: string
     if (fileData.slug === "index") {
-      // Same wording as every other page's suffix, minus the leading " | ".
-      title = titleSuffix.replace(/^\s*\|\s*/, "") || cfg.pageTitle
+      title = cfg.siteTagline ? `${cfg.pageTitle} | ${cfg.siteTagline}` : cfg.pageTitle
+    } else if (fileData.slug?.startsWith("tags/")) {
+      // Several tags share a name with a note (Miso, Amazake, Shio Koji)
+      title = `${baseTitle}: All Notes${titleSuffix}`
     } else {
       // Create descriptive titles based on content type and tags
       let titleContext = ""
@@ -144,10 +149,16 @@ export default (() => {
           if (!isRecipe) return null
 
           const frontmatter = fileData.frontmatter || ({} as any)
+          const { ingredients, steps } = extractRecipe(tree as Root)
           const recipeData = {
             "@context": "https://schema.org/",
             "@type": "Recipe",
-            name: title,
+            name: baseTitle,
+            image: new URL(
+              fileData.cardImage ??
+                (usesCustomOgImage ? `/${fileData.slug}-og-image.webp` : "/static/og-image.webp"),
+              url,
+            ).href,
             description: description,
             author: {
               "@type": "Organization",
@@ -159,13 +170,14 @@ export default (() => {
               name: "Northeast Larder",
               url: "https://northeastlarder.com",
             },
-            datePublished: frontmatter.date || new Date().toISOString().split("T")[0],
+            ...(frontmatter.date && { datePublished: frontmatter.date }),
+            ...(ingredients.length > 0 && { recipeIngredient: ingredients }),
+            ...(steps.length > 0 && { recipeInstructions: steps }),
             recipeCategory: frontmatter.category || "Fermentation",
             keywords: frontmatter.keywords || tags.join(", "),
             ...(frontmatter.prep_time && { prepTime: `PT${frontmatter.prep_time}` }),
             ...(frontmatter.cook_time && { cookTime: `PT${frontmatter.cook_time}` }),
             ...(frontmatter.servings && { recipeYield: frontmatter.servings }),
-            ...(frontmatter.difficulty && { difficulty: frontmatter.difficulty }),
           }
 
           return (

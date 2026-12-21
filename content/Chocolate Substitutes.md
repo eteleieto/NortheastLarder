@@ -12,14 +12,14 @@ Chocolate doesn't grow in the Northeast — nor most of the world — but it is 
 
 Cocoa is only grown along a narrow tropical band and is subject to volatile weather conditions which have worsened in recent years due to climate change. Its production process is long, oftentimes taking a few weeks or longer. To farm it, land must be cleared, which is often rainforest land. For all of these reasons and more, chocolate is relatively expensive to produce and reliant upon complex supply chains. The volatility of this supply chain has resulted in a number of cocoa shortages, such as the [recent cacao crisis](https://en.wikipedia.org/wiki/Cocoa_crisis_(2020s)). In short, if a product that replicates the sensory properties of chocolate were created using cost-effective, widely available ingredients, such as grains, this would be an important advancement in a market worth almost $200 billion.
 
-![[Coffee & Chocolate Substitutes-3.webp|600|600]]
+![[Coffee & Chocolate Substitutes-3.webp|Vintage French chocolate and tea poster with a woman, a girl and a cat at a table|600]]
 *Chocolate and tea advertisement by Théophile-Alexandre Steinlen, 1895. Image: [Bibliothèque nationale de France via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Compagnie_fran%C3%A7aise_des_Chocolats_et_des_th%C3%A9s_affiche,_Steinlen.jpg) (public domain).*
 
 ## The Taste of Chocolate
 
 The transformation in taste from raw cocoa bean to chocolate owes to its fermentation — a complex process involving bacteria, mold, and yeast — which, through enzymatic breakdown, create the precursors for chocolate flavor. When roasted, these precursors develop into the flavor we know as chocolate.[^1] So, is there a way to replicate these precursors to create a product that is sensorily very similar to chocolate when roasted? Likewise, can this process — which creates such a variety of compelling flavors as only a single species (*theobroma cacao*) — be utilized to create novel flavors using substrates other than cacao? If extended to agricultural products that grow in abundance or byproducts, can we develop the same richness and depth of flavor?
 
-![[Roasted Cacao Beans.webp|600|600]]
+![[Roasted Cacao Beans.webp|Close-up of a heap of reddish-brown roasted cacao beans|600]]
 *Roasted cacao beans, where fermentation-derived precursors become familiar chocolate aromas. Photo: [SuperManu and Una Smith, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cacao-roasted.jpg) (CC BY-SA 3.0; cropped and resized).*
 
 This is what we are exploring. It is possible a convincing substitute may be a blend of several crops, each playing a particular role, rather than one seed.[^2]
@@ -28,7 +28,7 @@ This is what we are exploring. It is possible a convincing substitute may be a b
 
 Fermentation outside of the seed is the foundation of chocolate flavor inside the seed. Yeast, lactic acid bacteria, and acetic acid bacteria first digest the fruit around the bean. In doing so, they release enzymes which further aid in the breakdown of the bean and the formation of flavor. Alcohol, acid, and heat produced as a byproduct of this fermentation kills the seed. The bean's own enzymes can then act on storage proteins and sucrose within the seed, forming a unique mixture of peptides, free amino acids, and sugars. These are the precursors of chocolate flavor.[^3]
 
-![[Cacao Fermentation.webp|600|600]]
+![[Cacao Fermentation.webp|Pale cacao seeds in a wooden box, partly covered with banana leaves|600]]
 *Cacao seeds fermenting under banana leaves in a wooden box, with a thermometer embedded in the mass. Photo: [Scot Nelson, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fermentation_of_cacao_seeds.jpg) (CC0; resized).*
 
 During roasting, these flavor precursors undergo Maillard and Strecker reactions and form aldehydes, pyrazines, and other compounds associated with the flavor of chocolate, of course, in addition to malt, nuts, flowers and fruit.[^4] So, it is fermentation and the resulting acids, alcohols, and enzymes produced which — when reacting with a specific set of storage proteins and sugars — create the flavor of chocolate.
@@ -43,14 +43,14 @@ So, the primary components of recreating a chocolate-like fermentation are:
 4. (optionally) **Aromatic Fermentation**. A yeast or mixed yeast/LAB/AAB fermentation after partial saccharification could contribute to the creation of fruity esters and alcohols which form the foundation of some of the flavor of cocoa.
 5. **Enzymatic Breakdown**. Enzymatic breakdown — especially of proteins — is necessary to form the amino acid and peptide precursors for chocolate-like flavor. Fungal enzymes can be used here for a balanced profile of many different enzymes, including proteases.[^8]
 
-![[Blackened Rye Koji.webp|600|600]]
-*Soybeans after weeks of koji-driven [[Blackening (Enzymatic)|blackening]] at 140°F, before roasting — our first pass at building chocolate-like precursors outside of cacao.*
+![[Blackened Rye Koji.webp|Dark, glossy blackened grain-like kernels heaped in a glass bowl|600]]
+*Rye after weeks of koji-driven [[Blackening (Enzymatic)|blackening]] at 140°F, before roasting — our first pass at building chocolate-like precursors outside of cacao.*
 
 ## A Breakdown of Northeastern Substrates
 
 **Fava Bean** is the most close to cacao in terms of distribution of storage proteins. It may require special processing to avoid excess oxygenation and generation of bean-like flavor from lipoxygenase enzymes (the typical 'beany' flavor producing enzyme found in many legumes, including soybeans).[^9] Processing can also reduce the vicine and convicine that make fava a hazard for people with G6PD deficiency, though the reported reductions vary and should not be treated as making it safe for everyone.[^10] Solid-state fermentation with *Aspergillus oryzae* or *Rhizopus oligosporus* changes its composition, antinutrients, and aroma in distinct ways, though neither has been shown to produce cocoa flavor.[^11]
 
-![[Dried Fava Beans.webp|600|600]]
+![[Dried Fava Beans.webp|Nine reddish-brown dried fava beans spread on a white surface|600]]
 *Dried fava (_Vicia faba_) seeds, the substrate whose globulin profile most closely resembles cacao. Photo: [Batholith, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vicia_faba_seeds_20101107.jpg) (public domain).*
 
 **Sunflower Seed and Pumpkin Seed** can add fat, protein, and coffee or chocolate like acids. Defatted meal or presscake may be the better option here.[^7]
@@ -76,7 +76,7 @@ So, the primary components of recreating a chocolate-like fermentation are:
 - [Black Garlic: Food Safety Considerations During Production and Storage](https://ncceh.ca/sites/default/files/2023-06/Black%20Garlic%20Jun%207%2C%202023.pdf)
 - [Nukoko's published cocoa-free chocolate patent](https://patents.google.com/patent/WO2024095016A1/en)
 - [Planet A Foods / ChoViva](https://choviva.com/)
-- [Voyage Foods](https://voyagefoods.com/our-process)
+- [Voyage Foods](https://web.archive.org/web/20251008201006/https://voyagefoods.com/our-process)
 - [WNWN Food Labs](https://www.eatwinwin.com/)
 - [Endless Food Co.](https://endlesscph.com/)
 - [Nordic Food Lab: Roasting Koji](https://nordicfoodlab.org/blog/2013/12/roasting-koji/)

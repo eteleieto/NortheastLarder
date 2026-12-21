@@ -17,6 +17,13 @@ export const Static: QuartzEmitterPlugin = () => ({
       await fs.promises.mkdir(dirname(dest), { recursive: true })
       await fs.promises.copyFile(src, dest)
       yield dest
+
+      // Crawlers only look for robots.txt at the site root
+      if (fp === "robots.txt") {
+        const rootDest = joinSegments(argv.output, fp) as FilePath
+        await fs.promises.copyFile(src, rootDest)
+        yield rootDest
+      }
     }
   },
   async *partialEmit() {},

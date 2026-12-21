@@ -8,7 +8,7 @@ pairing:
 
 Koji is made by cultivating a mold on a cooked grain or legume substrate. It is central to traditional Japanese fermented foods like [[Miso]], [[Soy Sauce]], [[Sake]], [[Amazake]], [[Shochu]], and [[Mirin]]. This exploration focuses on using koji to transform regional ingredients from the Northeast into complex sources of flavor, sweetness, and umami, with an additional goal of developing a gluten-free option.
 
-The principal species are [[Aspergillus Oryzae|*Aspergillus oryzae*]], [[Aspergillus Sojae|*A. sojae*]], and [[Aspergillus Luchuensis|*A. luchuensis*]]. Strains are selected for different emphases: proteases suit protein-rich ferments such as miso and soy sauce, amylases suit starch-to-sugar work such as sake and amazake, and *A. luchuensis* also produces the citric acid important to shochu.
+The principal species are *[[Aspergillus Oryzae|Aspergillus oryzae]]*, *[[Aspergillus Sojae|A. sojae]]*, and *[[Aspergillus Luchuensis|A. luchuensis]]*. Strains are selected for different emphases: proteases suit protein-rich ferments such as miso and soy sauce, amylases suit starch-to-sugar work such as sake and amazake, and *A. luchuensis* also produces the citric acid important to shochu.
 
 On a suitable cooked grain, spores germinate into branching hyphae that penetrate the substrate and form a mycelial network. The mold digests externally: amylases split starch into simpler sugars, proteases split proteins into peptides and amino acids, and lipases release fatty acids. After roughly two days, these reactions make the grain sweet, fruity, and rich in umami.[^1] In soy-sauce koji, *A. oryzae* and *A. sojae* also secrete peptidases and cellulases as well as proteinases and amylases.[^2]
 

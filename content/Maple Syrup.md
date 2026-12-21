@@ -29,5 +29,5 @@ The familiar light-to-dark range is therefore a record of both sap chemistry and
 [^2]: University of Maine Cooperative Extension, “[How to Tap Maple Trees and Make Maple Syrup](https://extension.umaine.edu/publications/7036e/),” updated 2025.
 [^3]: University of Maine Cooperative Extension, “[Maple Syrup Quality Control Manual](https://extension.umaine.edu/publications/7038e/appendix/),” accessed July 17, 2026.
 [^4]: Harold McGee, *On Food and Cooking: The Science and Lore of the Kitchen*, rev. ed. (Scribner, 2004), PDF p. 683.
-[^5]: University of Vermont Extension, “[Maple: A Sap to Syrup Guide](https://www.uvm.edu/sites/default/files/media/Maple_Mini_Manual.pdf),” accessed September 9, 2026.
+[^5]: University of Vermont Extension, “[Maple: A Sap to Syrup Guide](https://www.uvm.edu/d10-files/documents/2024-04/Maple_Mini_Manual.pdf),” accessed December 21, 2026.
 [^6]: University of Maine Cooperative Extension, “[The Future of Sugar Maples in Maine](https://extension.umaine.edu/signs-of-the-seasons/news-events/the-future-of-sugar-maples-in-maine/),” accessed September 9, 2026.

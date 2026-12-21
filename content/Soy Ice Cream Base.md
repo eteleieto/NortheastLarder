@@ -67,41 +67,21 @@ Blender
 - Adding fiber or flour, such as dried [[Okara|okara]] or [[Sunflower Seed|sunflower seed]] protein (a byproduct of oil production), could also act as a stabilizer.
 - A future iteration may explore a mixture between soy and [[Peanut|peanut]].
 - We may also test a "freeze, churn, freeze" method to improve the structure.
+- Plain soy milk turns snow-like when frozen. It blends through creamy, but stays dry and not very creamy on the palate.
+- An oleogel works very well. It lets us decrease the soy solids and significantly reduces iciness.
 
+## Ideas for Improvement
 
+- **Soluble fiber:** Inulin can improve ice cream texture, and the beta-glucans in [[Oat|oat]] may do something similar in combination with soy. [[Jerusalem Artichoke|Jerusalem artichoke]] is another possible source of inulin.
+- **Starch:** Gelatinized oat could be mixed with soy for protein and fat, along with emulsified oils.
+- **Other fiber:** Kinako helped a lot, so other fiber may too (think dark chocolate gelato). One option is to grind kinako and oil in the wet grinder and use that as a base. [[Okara|Okara]] is also worth trying.
+- **Sweeteners to compare:** [[Maple Syrup|maple syrup]], [[Sorghum Syrup|sorghum syrup]], [[Honey|honey]], malt sugar, and koji sugar.
+- **Possible next recipe:** Soy milk, some gelatinized [[Oat Milk|oat milk]], and potentially some pulverized fiber.
 
+## Open Questions
 
+- Does coagulating the soy milk meaningfully improve the texture compared with normal soy milk?
 
+## Reference
 
-
-Plain Soymilk:
-a lot lkike snow when frozen and blended through creamy - dry and notn very creamy
-
-sorghum:
-respin nee
-
-
-
-A few more thoughts on improvement: soluble fibers like inulin can improve ice cream texture (look into other soluble fibers -- beta glucans in oat is one, maybe doing a combo between soy) - and potentially starch in the ice cream base -- so maybe some gelatinized oat mixed with soy for protein and fat with some emulsified oils (?) -- the kinako helped a lot, so maybe any fiber (think dark chocolate gelato) so what about grinding kinako plus oil in the wet grinder maybe with something else and doing that as a base - what about okara
-
-what about blending different roots in -- jerusalem artichoke for the inulin fiber
-
-main questions: does coagulating the soymilk meanginfully improve the texture compared to the normal soymilk?
-
-potential new recipe:
-
-soymilk, some gelatinized oatmilk, potentially some pulverized fiber
-
-https://www.icecreamscience.com/vegan-ice-cream-selecting-a-non-dairy-fat/
-
-
-sweeteners:
-maple syrup
-sorghum syrup
-honey
-malt sugar
-koji sugar
-
-
-
-oleogel!!!! it works wonders. you can decrease the amount of soy solids and it significantly reduces iciness
+- [Vegan ice cream: selecting a non-dairy fat](https://www.icecreamscience.com/vegan-ice-cream-selecting-a-non-dairy-fat/), Ice Cream Science

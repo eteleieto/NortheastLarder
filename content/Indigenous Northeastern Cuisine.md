@@ -6,7 +6,7 @@ author: Joe Laufer
 date: 2026-09-23
 ---
 
-### Introduction
+## Introduction
 
 The modern cuisine of the Northeast US developed after the onset of Western industrial abundance; refrigeration, cane sugar, and cheap trade arrived before regional constraints shaped a distinctive and coherent food culture. There was, of course, a cuisine before colonization; rather, there were many cuisines. For thousands of years — both before and after agriculture — the Indigenous inhabitants of the Northeast cooked under constraints we may consider generative: long winters, seasonal gluts, little or no salt, and no refrigeration. Our written sources on these cuisines are sparse and largely produced by outsiders, often long after the fact. But, from a careful reading of these sources, alongside archaeology and testimony from extant Indigenous Northeastern communities, we can construct a coherent — albeit fragmented — picture of how these cuisines likely functioned.
 
@@ -15,7 +15,7 @@ To define the scope: Indigenous Northeast food spans many distinct historical co
 ![[Assets/Attachments/Seneca Midwinter Corn Pounding 1909 (Parker).webp]]
 *Feast makers at the Seneca midwinter festival in New York, February 1909, pounding corn in a wooden mortar. Photograph from Arthur C. Parker, Iroquois Uses of Maize and Other Food Plants (1910), plate 12.*
 
-### The Indigenous Landscape Before Colonization
+## The Indigenous Landscape Before Colonization
 
 At the mouth of the Saco River in 1605, French explorer Samuel de Champlain found beans, corn, and squash co-planted in hills; they grew into one another, with beans climbing the cornstalks. He also discovered storage practices: corn preserved for the winter in grass sacks buried in trenches of sand.[^1] This "Three Sisters" planting orientation is a commonly understood story of Indigenous agriculture, but archaeobotanical remains illustrate a somewhat more complex one. Along the Upper Delaware Valley, remains have been discovered of sunflower, chenopodium (a quinoa relative), and marshelder[^2], a daisy-family plant grown for its oily seed. Field fertility appears to have been carefully maintained.[^3] Colonists described Indigenous people burying fish in corn mounds as fertilizer, though some historians question whether the practice predates European contact.[^4]
 
@@ -23,13 +23,13 @@ Food migrated with the season, and people migrated with the food. Spring ushered
 
 Communities were not isolated. Food became a medium of exchange, both among Native nations and with colonists. Roger Williams, who wrote a phrasebook of the Narragansett language in 1643, recorded trading of corn, skins, venison, and fish, in addition to craft goods like bows and dishes.[^8] As a result, storage became both a seasonal necessity and a foray into the economic. The Wendat grew two or three years' worth of corn, both as insurance for their own use and for trade.[^9] Europeans immediately adopted maize; in 1628, the Plymouth colonists shipped corn surplus north to trade for beaver, even circulating wampum beads, a local currency made from purple-hued quahog shells.[^10] Some food items became adopted by Europeans, and are better preserved as such; *nokehick* became "nocake," *msickquatash* became "succotash," and *nasaump*, a corn porridge, became the "samp" that the colonial governor John Winthrop Jr. called "the most common diet of the planters" in New England's first years.[^8][^11] Though many items of this pre-colonial cuisine have become lost, some have survived and permuted through European — now American — adoption.
 
-### The Indigenous Larder
+## The Indigenous Larder
 
 Indigenous Northeast US cuisine, like all cuisines — [[How Cuisines Change|we argue]] — is composed of a shared lexicon of ingredients, techniques, and form. 
 
 Let's examine what we know of each.
 
-#### The Pantry
+### The Pantry
 
 Like rice for many Asian cuisines, corn was undoubtedly the staple of Indigenous Northeastern cuisine. Also like rice, it took many varied forms: as a starch, as a vegetable, as a flour, as a snack, and so on. 
 
@@ -50,7 +50,7 @@ Surprisingly, salt seems to have been largely absent. European visitors noticed 
 
 Drinks were varied, though water alone — at least for the Wendat — was the primary drink.[^9][^16] The starch-laden water left over from boiling corn was drunk as a treat.[^12] Crushed hickory nuts were boiled in water to make a sort of nut-milk.[^12][^16] Maple sap was drunk fresh as a lightly sweet beverage, and berries were steeped in water sweetened with maple sugar. Teas and aromatics were diverse and variable, including black birch, sassafras, spicebush, hemlock, monarda, and wintergreen. Some were drunk with meals.[^16] Fermented drinks seem to have been rare, in contrast with many other grain-based cuisines, and grapes, despite their prominence as a wild species, were not fermented.[^16]
 
-#### The Art
+### The Art
 
 To a cuisine, ingredients are as a lexicon, and techniques as a grammar. Here are some of the various recorded techniques of the Indigenous Northeast kitchen:
 
@@ -74,7 +74,7 @@ Fermentation played a proportionally small role, as far as we can tell, in Indig
 
 Tapping maple trees for sap is deserving of a much longer explanation, but I'll provide a short one here. First, a slanted cut in the maple trunk was made, into which a spout was stuck to guide the sap into a tub made of bark.[^12] While what came next before contact is debated, some early French writers noted that the Indigenous people did not boil down the sap into sugar until shown by the Europeans; others insist the opposite.[^16][^17] The process of tapping and the maple tree itself were honored in ceremony.[^12]
 
-#### The Kitchen
+### The Kitchen
 
 Technique shaped the tools of the Indigenous kitchen, and the tools shaped technique. 
 
@@ -83,7 +83,7 @@ The wooden mortar and pestle was essential for pounding corn for porridge and fl
 ![[Assets/Attachments/Dawson Site Rimsherds (Tache et al 2025).webp|600]]
 *Rim sherds from fifteenth- and sixteenth-century Iroquoian cooking pots at the Dawson site in present-day Montreal, selected for residue analysis that found traces of maize and fish cooked together. From Karine Taché et al., [“Farmers with a Taste for Fish,”](https://doi.org/10.1017/aaq.2024.51) American Antiquity (2025), fig. 2 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).*
 
-### The Indigenous and Modern Northeasts
+## The Indigenous and Modern Northeasts
 
 Our records of Indigenous cuisine — though sparse — show the ability of a cuisine to adapt to constraints, oftentimes toward the end of great deliciousness. A cuisine without significant amounts of salt developed new methods to create savoriness. One that couldn't readily store liquids, dried foods for preservation and travel. One around a single grain — corn — turned it into dozens of forms and functions. And the cooking technology itself, and the restrictions of its use, informed the development of food culture.
 

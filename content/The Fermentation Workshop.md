@@ -5,7 +5,9 @@ tags:
 date: 2025-09-09
 description: A two-part workshop on lacto-fermentation, shared tasting, and collaborative documentation.
 ---
-# 2-Part Fermentation Workshop
+## 2-Part Fermentation Workshop
+
+*This workshop took place in September 2025 and sign-ups are closed. The original announcement is kept below, with photos from the event at the end.*
 
 ## Join us for a workshop, dialogue, and lunch.
 
@@ -16,8 +18,6 @@ Everyone will receive their own bell jar, fermentation weight, a bountiful table
 We will then gather again (optionally) the following Saturday for a lunch. Everyone will bring their ferments and we'll savor our collective efforts through a lunch consisting of rice, fresh tofu from Fong On, some garums and misos that we've been crafting, hot tea from regional grains, and of course: everyone's ferments.
 
 Of course, we will make sure all ferments are done properly and safe to consume.
-
-[Here](https://airtable.com/appxtM5HGIyf4DSF4/pagpfERt5v7iO08c5/form) is the signup form.
 
 ## More Information
 

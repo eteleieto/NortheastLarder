@@ -8,14 +8,14 @@ project:
 ---
 ## Background
 
-The objective is to produce a [[Garum|garum]] from [[Tempeh|tempeh]] to leverage umami synergy. Synergistic umami relies on pairing free glutamates with nucleotides such as IMP and GMP, which are typically concentrated in animal products, yeast, and [[Shiitake|shiitake mushrooms]]. 
+The objective is to produce a [[Garum|garum]] from [[(ONG) Tempeh|tempeh]] to leverage umami synergy. Synergistic umami relies on pairing free glutamates with nucleotides such as IMP and GMP, which are typically concentrated in animal products, yeast, and [[Shiitake|shiitake mushrooms]]. 
 
-During tempeh fermentation, the mold produces small amounts of IMP and GMP. When combined with the enzymatic breakdown from [[Koji|koji]] (releasing free amino acids/glutamates), this should theoretically yield significantly more umami depth than using raw or cooked grains alone.
+During tempeh fermentation, the mold may produce small amounts of these nucleotides. If so, when combined with the enzymatic breakdown from [[Koji|koji]] (releasing free amino acids/glutamates), this should theoretically yield significantly more umami depth than using raw or cooked grains alone.
 
 ## Formula
 
 ### Ingredients
-- 1,636 g Wheat and oat [[Tempeh|tempeh]]
+- 1,636 g Wheat and oat [[(ONG) Tempeh|tempeh]]
 - 1,636 g [[Rye Koji|rye koji]]
 - 3,272 g Water (1:1 ratio to total solid substrate)
 - 5% Salt by total mass of the mixture (solids + water)
@@ -27,4 +27,4 @@ During tempeh fermentation, the mold produces small amounts of IMP and GMP. When
 
 ## Future Adjustments
 
-- Tempeh mold (*Rhizopus*) may not be the most efficient nucleotide producer for this application. Research suggests certain *Placidia mycetes* species yield significantly higher levels of IMP and GMP; running a subsequent trial with those cultures could amplify the umami effect substantially.
+- Tempeh mold (*Rhizopus*) may not be the most efficient nucleotide producer for this application. Other molds may yield more IMP and GMP, and a later trial with a different culture could test whether that amplifies the umami effect.

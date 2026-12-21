@@ -60,4 +60,4 @@ Grain Mill or Mortar and Pestle
 - The final batch showed promising growth, though there is still room for improvement in coverage and density.
 - The resulting oat koji will be tested in various applications, including [[Blackening (Enzymatic)|blackening]], [[Shio Koji|shio koji]], and [[Amazake|amazake]], to assess its enzymatic strength.
 - 
-![[Assets/Attachments/IMG_1897.webp|200x435]]
+![[Assets/Attachments/IMG_1897.webp|Close-up of oats bound together by a dense layer of white koji mold|200x435]]

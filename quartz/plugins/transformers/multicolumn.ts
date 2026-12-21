@@ -154,7 +154,8 @@ function convertWikilinksToMarkdown(md: string): string {
     // Use alias if provided, otherwise use the file path
     const displayText = alias ?? fp
 
-    return `[${displayText}](${linkTarget})`
+    // Angle brackets keep targets with spaces or parentheses valid Markdown
+    return `[${displayText}](<${linkTarget}>)`
   })
 }
 

@@ -122,7 +122,7 @@ export default ((opts?: Partial<TagContentOptions>) => {
           <article class={classes}>{content}</article>
           <div class="page-listing">
             <div>
-              <GridPageList {...listProps} sort={options?.sort} />
+              <GridPageList {...listProps} sort={options?.sort} titleTag="h2" />
             </div>
           </div>
         </div>

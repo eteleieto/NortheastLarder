@@ -7,8 +7,6 @@ date: 2026-06-23
 project:
 description: These trials test coagulants, milk thickness, and steaming variables for making set tofu.
 ---
-# Silken Tofu Experiments
-
 ## Background
 The goal of these trials is to experiment with different variables for making set tofu. The primary areas of focus are:
 - [[Soy Milk|soy milk]] thickness (ratios of soaked beans to water).

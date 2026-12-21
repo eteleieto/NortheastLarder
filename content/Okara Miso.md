@@ -61,4 +61,4 @@ Kitchen Scale
 - This process highlights an efficient method for upcycling food production byproducts into a high-value, protein-rich ferment.
 
 
- ![[IMG_1656.webp|200x267]]
+ ![[IMG_1656.webp|Lidded glass jar of pale paste labeled Okara Miso on a steel counter|200x267]]

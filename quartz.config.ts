@@ -12,7 +12,8 @@ const isDev = process.env.QUARTZ_DEV === "1"
 const config: QuartzConfig = {
   configuration: {
     pageTitle: "Northeast Larder",
-    pageTitleSuffix: " | Northeast Larder - Fermentation & Regional Food Lab",
+    pageTitleSuffix: " | Northeast Larder",
+    siteTagline: "Fermentation & Regional Food Lab",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
@@ -93,6 +94,8 @@ const config: QuartzConfig = {
       Plugin.ContentIndex({
         enableSiteMap: true,
         enableRSS: true,
+        // The feed carries the lab's own posts, not ingredient and source note edits.
+        rssTags: ["BLOG", "PROJECT", "EXPERIMENT", "RECIPE", "EVENT"],
       }),
       Plugin.Assets(),
       Plugin.Static(),

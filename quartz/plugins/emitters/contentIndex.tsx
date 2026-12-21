@@ -30,6 +30,8 @@ interface Options {
   rssLimit?: number
   rssFullHtml: boolean
   rssSlug: string
+  /** Only include notes with one of these tags in the RSS feed. Omit to include everything. */
+  rssTags?: string[]
   includeEmptyFiles: boolean
 }
 
@@ -134,9 +136,13 @@ export const ContentIndex: QuartzEmitterPlugin<Partial<Options>> = (opts) => {
       }
 
       if (opts?.enableRSS) {
+        const { rssTags } = opts
+        const feedIndex: ContentIndexMap = rssTags
+          ? new Map([...linkIndex].filter(([_, c]) => c.tags.some((t) => rssTags.includes(t))))
+          : linkIndex
         yield write({
           ctx,
-          content: generateRSSFeed(cfg, linkIndex, opts.rssLimit),
+          content: generateRSSFeed(cfg, feedIndex, opts.rssLimit),
           slug: (opts?.rssSlug ?? "index") as FullSlug,
           ext: ".xml",
         })

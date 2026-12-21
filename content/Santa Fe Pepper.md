@@ -19,6 +19,6 @@ Santa Fe peppers and [[Hungarian Wax Pepper|Hungarian wax peppers]] are similar-
 
 The cultivar is a plausible Northeast field or high-tunnel crop because Cornell's regional variety record lists fruit maturity at roughly 75–80 days, considerably earlier than many long-season peppers. Its medium-thick wall gives it more chew and usable flesh than a thin hot chile, while the yellow-to-orange-to-red progression lets the same planting move from bright, grassy flavor toward a sweeter, more fully ripened one.[^3] As with other peppers, the waxy cuticle is part of the fruit's postharvest barrier: damage or water loss changes texture before the aroma has necessarily disappeared.[^2]
 
-[^1]: Cornell Cooperative Extension, “[Santa Fe Grande Peppers](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=3396),” accessed July 17, 2026.
+[^1]: Cornell Cooperative Extension, “[Santa Fe Grande Peppers](https://web.archive.org/web/20230410030824/http://vegvariety.cce.cornell.edu/main/detail.php?variety_id=3396&filterBy=0),” accessed July 17, 2026.
 [^2]: N. K. Lownds, M. Banaras, and P. W. Bosland, “[Relationships Between Postharvest Water Loss and Physical Properties of Pepper Fruit](https://doi.org/10.21273/HORTSCI.28.12.1182),” *HortScience* 28, no. 12 (1993): 1182–1184.
-[^3]: Cornell Cooperative Extension, “[Santa Fe Grande Peppers](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=3396),” accessed August 30, 2026.
+[^3]: Cornell Cooperative Extension, “[Santa Fe Grande Peppers](https://web.archive.org/web/20230410030824/http://vegvariety.cce.cornell.edu/main/detail.php?variety_id=3396&filterBy=0),” accessed August 30, 2026.

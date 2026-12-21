@@ -14,12 +14,12 @@ In the Northeast US, tea cultivation is limited to practically non-existant, wit
 
 Of course, there are many historical reference points for herbal teas, including in the Northeast. [[New Jersey Tea|New Jersey tea]] (*Ceanothus americanus*) was used in place of imported tea during the American Revolution.[^2] Other leaves and flowers used for herbal teas include [[Fireweed|fireweed]], [[Red Raspberry|red raspberry leaf]], [[Nettle|nettle]], [[Bee Balm|bee balm]], [[Anise Hyssop|anise hyssop]], [[Lemon Balm|lemon balm]], [[Mint|mint]], [[Chamomile|chamomile]], [[Linden|linden]], [[Lilac|lilac]], [[Violet|violet]], and [[Pineapple Weed|pineapple weed]]. Fruit, berry, and sour-plant preparations include [[Staghorn Sumac|staghorn sumac]], [[Cranberry|cranberry]], [[Sour Cherry|sour cherry]], [[Apple|apple]], [[Rose Hip|rose hip]], and [[Rhubarb|rhubarb]]. One plant, [[Yaupon Holly|yaupon holly]], even has its own caffeine, the only such native North American plant.
 
-![[New Jersey Tea Flowers.webp|600|600]]
+![[New Jersey Tea Flowers.webp|Close-up of a frothy cluster of small white New Jersey tea flowers|600]]
 *Flowering New Jersey tea, a native shrub whose leaves were historically used as a tea substitute. Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_Jersey_Tea_(35268197676).jpg)*
 
 Other preparations draw from aromatic seeds, berries, twigs, bark, and needles, including [[Spicebush|spicebush]], [[Caraway|caraway]], [[Spruce|spruce]], and [[Pine|pine]]. Roasted grain and root teas include [[Rye|rye]], [[Barley|barley]], [[Buckwheat|buckwheat]], [[Corn|corn]], [[Oat|oat]], [[Sorghum|sorghum]], [[Dandelion|dandelion root]], and [[Burdock|burdock root]]. Fungi form another category of infusions. [[Maple Syrup|Maple syrup]], honey, fruit reductions, [[Amazake|amazake]], and malted-grain syrups are possible Northeastern additions to any of these preparations.
 
-![[Spicebush Berries.webp|600|600]]
+![[Spicebush Berries.webp|Spicebush branch with broad green leaves and small clusters of red berries|600]]
 *Native spicebush with ripe berries, one of several aromatic Northeastern plants suited to infusion. Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spicebush_(Lindera_benzoin)_branch_with_berries.jpg)*
 
 Byproducts may also be germaine for herbal teas. Fruit skins and pomace, raspberry leaves, strawberry tops, herb stems, spent grain, corn silk, and grain screenings all have flavor even after their primary product has been processed or harvested. Because the solids are strained out in herbal teas, an infusion can sometimes make use of fibrous materials that would be unpleasant to eat. 
@@ -34,7 +34,7 @@ For green tea, these reactions are avoided, which impacts the flavor but also in
 
 Beyond being composed of different plant material, herbal teas (leafs, shoots, grains, and so on) contain different endogenous enzymes which affect the viability of oxidation as a flavor-forming technique. Fireweed, raspberry, nettle, and *Camellia sinensis* will therefore develop quite differently than traditional tea, though these techniques can often still be effectual, depending on such compounds and enzymes (for example, Nordic Food Lab found that rolled and oxidized fireweed developed fruitier, more tea-like aromas).[^4]
 
-![[Fireweed Flowers.webp|600|600]]
+![[Fireweed Flowers.webp|Pink-purple fireweed blossoms and slender reddish seed pods against a blue sky|600]]
 *Fireweed in flower near Thunder Bay, Ontario. Photo: [Ryan Hodnett, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fireweed_(Chamaenerion_angustifolium)_-_Thunder_Bay,_Ontario_01.jpg) (CC BY-SA 4.0)*
 
 Roasting can also contribute to complexity, especially for grains, roots, and seeds. Our existing [[Grain Tea|grain tea]] and [[Toasted Rye Tea|rye tea]] trials show the range from sweet and cereal-like to bitter, smoky, and burnt. Different reactions like the Maillard reaction contribute to flavor development as they do during many cooking processes.

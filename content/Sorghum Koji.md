@@ -58,5 +58,5 @@ Incubation Chamber
 - Despite the excess moisture in the second trial, the mold grew decently.
 - Future trials will focus on further refining moisture control methods during incubation.
 
-![[Assets/Attachments/IMG_1910.webp|200x356]]
+![[Assets/Attachments/IMG_1910.webp|Close-up of dark sorghum grains covered in fuzzy white and gray koji mold|200x356]]
 *Koji growth from the second trial on sorghum*

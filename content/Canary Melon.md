@@ -18,6 +18,6 @@ Canary melons belong to the winter-melon group of *Cucumis melo*, whose firm rin
 
 The fruit’s pale flesh and restrained aroma give it a different character from strongly perfumed orange-fleshed melons. Like other muskmelons, it develops its best sweetness and aroma as it approaches maturity on the vine. In the notebook it appears in a kombucha experiment, where that quiet melon sweetness can contribute fermentable sugar without dominating the drink with the floral musk associated with some other cultivars.
 
-[^1]: Virginia Cooperative Extension, “[Basic melon (Cucumis melo L.) physiology](https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-507/SPES-507.pdf),” pp. 1–2.
+[^1]: Virginia Cooperative Extension, “[Basic melon (Cucumis melo L.) physiology](https://pubs.ext.vt.edu/SPES/spes-507/spes-507.html),” pp. 1–2, accessed December 21, 2026.
 [^2]: University of Massachusetts Amherst, “[Melons—growing tips](https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/melons-growing-tips).”
 [^3]: University of New Hampshire Extension, “[Growing melons in New Hampshire](https://extension.unh.edu/blog/2020/09/growing-melons-new-hampshire),” 2020.

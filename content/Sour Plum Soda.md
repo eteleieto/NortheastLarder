@@ -12,7 +12,7 @@ description: This naturally fermented soda uses plums and a carrot bug starter f
 
 This is a naturally fermented soda made from [[Plum|plums]] using a [[Carrot Bug|carrot bug]] as the starter. The process involves blending ripe and slightly underripe plums, diluting the juice, and allowing it to ferment at room temperature to create natural carbonation.
 
-![[IMG_6411.webp|200x267]]
+![[IMG_6411.webp|Swing-top glass bottle of cloudy red-orange plum soda on a steel counter|200x267]]
 
 ---
 ## Recipe

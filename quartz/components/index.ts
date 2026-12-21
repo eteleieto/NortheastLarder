@@ -25,7 +25,6 @@ import Comments from "./Comments"
 import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
 import HamburgerMenu from "./HamburgerMenu"
-import Newsletter from "./Newsletter"
 import { CardList } from "./CardList"
 import ProjectLink from "./ProjectLink"
 import ProjectGallery from "./ProjectGallery"
@@ -60,7 +59,6 @@ export {
   Flex,
   ConditionalRender,
   HamburgerMenu,
-  Newsletter,
   CardList,
   ProjectLink,
   ProjectGallery,

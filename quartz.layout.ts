@@ -47,6 +47,7 @@ const pagesNav = Component.CategoryLinks({
     { name: "For Restaurants", slug: "For-Restaurants" as SimpleSlug },
     { name: "Documentation", slug: "Documentation" as SimpleSlug },
     { name: "Bookshelf", slug: "Bookshelf" as SimpleSlug },
+    { name: "Food Safety", slug: "Food-Safety" as SimpleSlug },
   ],
 })
 

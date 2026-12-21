@@ -1,8 +1,6 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import style from "./styles/footer.scss"
 import { resolveSiteLink, SimpleSlug } from "../util/path"
-// @ts-ignore
-import script from "./scripts/newsletter.inline"
 
 export default (() => {
   const Footer: QuartzComponent = ({ displayClass, fileData }: QuartzComponentProps) => {
@@ -25,6 +23,10 @@ export default (() => {
             ·
           </span>
           {link("Bookshelf", "Bookshelf")}
+          <span class="footer-sep" aria-hidden="true">
+            ·
+          </span>
+          {link("Food-Safety", "Food Safety")}
           <span class="footer-sep" aria-hidden="true">
             ·
           </span>
@@ -75,7 +77,6 @@ export default (() => {
     )
   }
 
-  Footer.afterDOMLoaded = script
   Footer.css = style
   return Footer
 }) satisfies QuartzComponentConstructor

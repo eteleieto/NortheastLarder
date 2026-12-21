@@ -27,6 +27,10 @@ Project pages are overview pages for a line of research. Related experiments app
 
 Some pages have already been written but are being updated. When you open one, you'll see an under-construction notice instead of the full article. We usually update these within a day.
 
+## Safety
+
+These are lab notes, not tested recipes. Read our [[Food Safety|food safety notes]] before trying a ferment at home.
+
 ## Contact
 
 Email [info@northeastlarder.com](mailto:info@northeastlarder.com).

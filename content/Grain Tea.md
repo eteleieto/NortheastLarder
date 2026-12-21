@@ -111,7 +111,7 @@ A new trial was conducted to evaluate six specific grains under standardized roa
 
 ## Photos
 
-![[Assets/Attachments/APC_0083 3.webp|200x267]]![[Assets/Attachments/APC_0071.webp|200x267]]![[Assets/Attachments/APC_0087 2.webp|200x267]]![[Assets/Attachments/APC_0086 2.webp|200x267]]![[Assets/Attachments/APC_0088 2.webp|200x267]]
+![[Assets/Attachments/APC_0083 3.webp|Six open tubs of grain roasted from pale to dark brown on a steel counter|200x267]]![[Assets/Attachments/APC_0071.webp|Nine tubs of steeped grains seen from above, from pale gold to black|200x267]]![[Assets/Attachments/APC_0087 2.webp|Lidded, labeled tubs of grain tea lined up along a steel counter|200x267]]![[Assets/Attachments/APC_0086 2.webp|Two stacks of tubs holding strained amber tea and grains steeping in dark liquid|200x267]]![[Assets/Attachments/APC_0088 2.webp|Hands arranging lidded tubs of steeping grain tea on a steel counter|200x267]]
 
 
 

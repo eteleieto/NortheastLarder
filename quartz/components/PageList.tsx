@@ -57,6 +57,8 @@ export function byDateAndAlphabeticalFolderFirst(cfg: GlobalConfiguration): Sort
 type Props = {
   limit?: number
   sort?: SortFn
+  /** Heading level for card titles; use h2 when the list sits directly under the page title */
+  titleTag?: "h2" | "h3"
 } & QuartzComponentProps
 
 export const PageList: QuartzComponent = ({ cfg, fileData, allFiles, limit, sort }: Props) => {
@@ -106,7 +108,14 @@ export const PageList: QuartzComponent = ({ cfg, fileData, allFiles, limit, sort
 }
 
 // New Grid PageList component for tag pages
-export const GridPageList: QuartzComponent = ({ cfg, fileData, allFiles, limit, sort }: Props) => {
+export const GridPageList: QuartzComponent = ({
+  cfg,
+  fileData,
+  allFiles,
+  limit,
+  sort,
+  titleTag: TitleTag = "h3",
+}: Props) => {
   const sorter = sort ?? byDateAndAlphabeticalFolderFirst(cfg)
   let list = allFiles.sort(sorter)
   if (limit) {
@@ -147,7 +156,7 @@ export const GridPageList: QuartzComponent = ({ cfg, fileData, allFiles, limit, 
                 <div class="grid-item-meta">
                   {page.dates && <Date date={getDate(cfg, page)!} locale={cfg.locale} />}
                 </div>
-                <h3 class="grid-item-title">{title}</h3>
+                <TitleTag class="grid-item-title">{title}</TitleTag>
                 {cleanedDescription && <p class="grid-item-description">{cleanedDescription}</p>}
               </div>
             </div>

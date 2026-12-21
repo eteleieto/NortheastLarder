@@ -34,7 +34,7 @@ The [website](https://github.com/eteleieto/NortheastLarder) and all of the techn
 
 If you're interested in some books and people who inspire us, please check out our [[Bookshelf|bookshelf]].
 
-We're currently working with a restaurant set to open in the Fall of 2026 in Brooklyn, NY.
+We're currently working with a restaurant in Brooklyn, NY.
 
 ## Contact
 

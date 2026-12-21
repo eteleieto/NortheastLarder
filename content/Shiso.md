@@ -31,7 +31,7 @@ Shiso syrup for cocktails. What about a [[Cheong|cheong]]?
 
 Could make an umeboshi with peach or cherry or other stone fruit, preserving in salt and shiso?
 
-[Shiso infused vinegar.](https://tartvinegar.com/products/shiso-aka-perilla-aka-beefsteak-vinegar)
+[Shiso infused vinegar.](https://web.archive.org/web/20250709043025/https://tartvinegar.com/products/shiso-aka-perilla-aka-beefsteak-vinegar)
 
 
 1. nectarine shiso lacto -> chutney with chilis

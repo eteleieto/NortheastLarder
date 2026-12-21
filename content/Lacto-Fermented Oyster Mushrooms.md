@@ -5,6 +5,7 @@ tags:
 pairing: 
 date: 2026-07-15
 project:
+description: This experiment lacto-ferments oyster mushrooms after freezing and thawing them to draw out water.
 ---
 ## Formula
 - 100g [[Oyster Mushroom|oyster mushrooms]]

@@ -6,11 +6,11 @@ description: A project exploring the culinary potential of plant-based byproduct
 date: 2026-07-08
 cardImage: Assets/Attachments/Flaxseed Oil Grinders.webp
 ---
-# Background
+## Background
 
 The world’s largest food industries create excesses of plant material – byproducts – during their production processes. The macronutrient profile of many of these byproducts is similar and ripe for valorization: primarily fiber and protein. Take the oil industry as an example. Canola/rapeseed and sunflower oil production alone are projected to generate about 78.3 million tonnes of meal and presscake co-products globally in 2026/2027.[^1] The brewing industry, likewise, produces about 37.8 million tonnes of spent grain annually.[^2] Soy okara alone – a byproduct of soymilk and tofu production – is estimated at about 14 million tonnes per year.[^3] Many such examples exist, but these three industries alone produce byproducts estimated to contain roughly 34–35.5 million tonnes of crude protein annually.[^4] Not taking into account projected growth – as newly industrializing countries increase consumption of refined products – the opportunity for upcycling these byproducts is enormous.
 
-![[Flaxseed Oil Grinders.webp|600|600]]
+![[Flaxseed Oil Grinders.webp|Black-and-white photo of two workers tending a long row of flaxseed roller grinders|600]]
 *Workers feed flaxseed into roller grinders, the first step in extracting linseed oil, circa 1945. Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flaxseed_is_fed_into_a_battery_of_five-roller_grinders,_the_first_step_in_extracting_linseed_oil_-_NARA_-_283916.jpg)*
 
 To focus only on protein, let’s reframe the opportunity in terms of per capita consumption. Using the FDA’s reference Daily Value of 50 grams of protein per person per day, or 18.25 kg per year, that amount of protein contained in just these three byproduct streams is equivalent to about 1.8–2.0 billion annual Daily Values.[^5] A rough market comparison makes the point even clearer. If this same amount of protein were replaced with a low-cost commodity protein such as soybean meal, it would have an illustrative gross commodity value of roughly $22 billion at recent global prices.[^6] This does not mean all of these byproducts can immediately become human food, nor are these gross comparisons realizable market values. Processing losses, food safety, protein quality, digestibility, and regulations are important. But of utmost importance is consumer acceptability, that is, deliciousness. To underscore this point, take the equivalent economic impact of replacing protein for which there is additional demand. At explicitly stated protein-content assumptions, the gross commodity equivalent would be about $600 billion for poultry[^7] and could exceed $1.4 trillion for beef.[^8]
@@ -23,7 +23,7 @@ Let’s take a brief look at these three byproducts, which we believe can be mad
 
 Brewers’ spent grain is the malt and grain residue produced during beer production. In taste it is somewhat neutral, with predictably malty and grain-like undertones, though some can be darker, roasted, or bitter depending on the brewing process and whether it came into contact with hops.[^2]
 
-![[Brewers Spent Grain.webp|600|600]]
+![[Brewers Spent Grain.webp|Close-up of tan grain kernels and husks left over from brewing|600]]
 *Wet grain hulls left after brewing. Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spent_grain.jpg)*
 
 BSG represents about 85% of brewing-specific waste by weight. About 20 kg of wet BSG is produced for every 100 liters of beer. The primary difficulty in upcycling BSG is that it is usually 70–80% water, which makes it highly perishable. On a dry basis, it contains roughly 20–22% protein, along with a large amount of fiber.[^2] With suitable drying mechanisms, the upcycling potential would be much greater.
@@ -34,7 +34,7 @@ About 70% of BSG is currently used as animal feed.[^14]
 
 Presscakes and meals are the solid materials left after oil is removed from seeds. “Presscake” usually refers to the residue of mechanical pressing, while “meal” can also include material produced through solvent extraction. The main examples here are canola/rapeseed and sunflower, though there are others: peanut, camelina, sesame, flax, coconut, and so on. The upcycling of these co-products, therefore, is a fairly regional problem. Their composition varies with the seed and extraction method, but the remaining material contains protein, dietary fiber, carbohydrates, minerals, residual fat, and various plant compounds.[^15]
 
-![[Canola Presscake Garum.webp|600|600]]
+![[Canola Presscake Garum.webp|Pile of short, mottled green and yellow canola presscake pellets|600]]
 *Canola presscake, the starting material for our [[Canola Presscake Garum|canola presscake garum]] experiment.*
 
 Canola/rapeseed and sunflower are especially produced at large scale. USDA’s July 2026 data project about 53.46 million tonnes of rapeseed meal and 24.85 million tonnes of sunflower seed meal globally in 2026/27.[^1] One review reports representative crude-protein contents of 42.8% for rapeseed oil cake and 35.6% for sunflower oilseed cake.[^15] Applying those representative figures to the USDA production totals gives a rough estimate of 31.7 million tonnes of crude protein per year, equivalent to about 1.7 billion annual 50-gram Daily Values.[^4][^5]
@@ -45,7 +45,7 @@ Both require attention and are not without caveats. Rapeseed can contain bitter 
 
 Plant-based milk and tofu production can also create insoluble residues (okara, in the case of soy milk production). Okara is the byproduct of filtering processed soybeans: the liquid becomes the milk or tofu base, while the pulp still contains protein, fiber, fat, minerals, and carbohydrates.[^3] Oats, almonds, rice, peas, and other plant materials can produce compositionally different residues depending on the manufacturing process.[^11]
 
-![[Okara Filtering.webp|600|600]]
+![[Okara Filtering.webp|Pale, crumbly wet okara heaped in a metal mesh strainer|600]]
 *Fresh okara being strained from soy milk. Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Okara_(soybean_pulp).jpg)*
 
 Like BSG, fresh okara is about 70–80% water, but on a dry basis it contains around 25–30% protein and 40–60% dietary fiber. About 1.1 kg of okara can be produced for every 1 kg of soymilk or tofu, with global production estimated at about 14 million tonnes per year. Soy okara alone may contain roughly 40–70 million annual 50-gram Daily Value equivalents.[^3][^4][^5]

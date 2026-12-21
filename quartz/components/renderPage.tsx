@@ -1,3 +1,4 @@
+import { resolvePageLinks } from "../util/resolvePageLinks"
 import { render } from "preact-render-to-string"
 import { QuartzComponent, QuartzComponentProps } from "./types"
 import HeaderConstructor from "./Header"
@@ -201,6 +202,7 @@ export function renderPage(
   // for the file cached in contentMap in build.ts
   const root = clone(componentData.tree) as Root
   renderTranscludes(root, cfg, slug, componentData)
+  resolvePageLinks(root, slug, componentData.allFiles)
 
   // set componentData.tree to the edited html that has transclusions rendered
   componentData.tree = root

@@ -15,7 +15,7 @@ The food science is what makes sweet potato interesting in a larder notebook. Mo
 
 [^1]: John Vaughan and Catherine Geissler, *The New Oxford Book of Food Plants*, 2nd ed. (Oxford University Press, 2009), p. 204 (PDF p. 239).
 [^2]: Harold McGee, *On Food and Cooking: The Science and Lore of the Kitchen*, rev. ed. (Scribner, 2004), PDF p. 319.
-[^3]: Rutgers NJAES, "[Sweetpotatoes: Commercial Vegetable Production Recommendations](http://njaes.rutgers.edu/pubs/commercialvegrec/sweet-potatoes.pdf)", accessed August 5, 2026.
-[^4]: Rutgers NJAES, "[New Jersey Sweet Potato Crop Profile](http://pestmanagement.rutgers.edu/NJinPAS/CropProfiles/NJSweetPotatoCP05.pdf)", accessed August 5, 2026.
-[^5]: USDA NASS, "[New Jersey Prospective Plantings 2011](http://www.nass.usda.gov/Statistics_by_State/New_Jersey/Publications/Current_News_Release/2011ProspectivePl.pdf)", accessed August 5, 2026.
+[^3]: Rutgers NJAES, "[Sweetpotatoes: Commercial Vegetable Production Recommendations](https://web.archive.org/web/20161027041431/http://njaes.rutgers.edu/pubs/commercialvegrec/sweet-potatoes.pdf)", accessed December 21, 2026.
+[^4]: Rutgers NJAES, "[New Jersey Sweet Potato Crop Profile](https://web.archive.org/web/20100722025421/http://www.pestmanagement.rutgers.edu/NJinPAS/CropProfiles/NJSweetPotatoCP05.pdf)", accessed December 21, 2026.
+[^5]: USDA NASS, "[New Jersey Prospective Plantings 2011](https://web.archive.org/web/20111019232705/http://nass.usda.gov/Statistics_by_State/New_Jersey/Publications/Current_News_Release/2011ProspectivePl.pdf)", accessed December 21, 2026.
 [^6]: The Produce News, "[Sweet potatoes and cranberries big items for Frank Donio in fall](https://theproducenews.com/new-jersey/sweet-potatoes-and-cranberries-big-items-frank-donio-fall)", accessed August 5, 2026.
